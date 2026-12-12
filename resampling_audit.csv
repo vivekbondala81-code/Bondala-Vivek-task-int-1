@@ -1,0 +1,4 @@
+strategy,legitimate,fraud
+Original,4728,72
+SMOTE,4728,1182
+Undersampling,288,72

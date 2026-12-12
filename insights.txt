@@ -1,0 +1,6 @@
+Source: data/demo_creditcard.csv
+Selected by training CV average precision: Unweighted logistic regression
+Test AP: 0.8859; ROC AUC: 0.9915.
+Validation threshold: 0.029205.
+Test costs (default/tuned): 150.0/105.0 illustrative units.
+Scores are not calibrated probabilities. Training cross-validation is stratified; only the chronological holdout option tests later observations, not future deployment.

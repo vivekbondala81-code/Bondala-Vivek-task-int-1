@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+data/creditcard.csv
+outputs/real/*.joblib
+predictions.csv
+.env
+
+outputs/chronological_real/
+outputs/real/
